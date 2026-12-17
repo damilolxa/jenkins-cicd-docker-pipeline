@@ -1,0 +1,7 @@
+.git
+tests/
+venv/
+__pycache__/
+*.pyc
+Jenkinsfile
+README.md
